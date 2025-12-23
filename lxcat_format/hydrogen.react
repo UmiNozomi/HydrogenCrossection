@@ -1,0 +1,78 @@
+# Hydrogen collision reactions for IEC simulation
+# Based on Tabata & Shirai (2000)
+# Format: Reactants -> Products
+#         lxcat threshold_energy data_file
+
+
+# H collisions
+H++H2->fastH
+lxcat 2.500000e+00 H2_06_IONIZATION.txt
+
+H++H2->Ha(total)
+lxcat 3.000000e+01 H2_08_EXCITATION.txt
+
+H++H2->momentum_transfer
+lxcat 0.000000e+00 H2_10_ELASTIC.txt
+
+
+# H2 collisions
+H2++H2->H3++H
+lxcat 0.000000e+00 H2_11_IONIZATION.txt
+
+H2++H2->slowH2+
+lxcat 0.000000e+00 H2_12_IONIZATION.txt
+
+H2++H2->fastH+
+lxcat 5.000000e+00 H2_14_IONIZATION.txt
+
+H2++H2->Ha(total)
+lxcat 4.000000e+02 H2_16_EXCITATION.txt
+
+
+# H3 collisions
+H3++H2->fastH+
+lxcat 1.100000e+01 H2_18_IONIZATION.txt
+
+H3++H2->fastH2+
+lxcat 1.550000e+01 H2_19_IONIZATION.txt
+
+H3++H2->fastH
+lxcat 1.550000e+01 H2_20_IONIZATION.txt
+
+H3++H2->fastH2
+lxcat 0.000000e+00 H2_21_IONIZATION.txt
+
+H3++H2->Ha(total)
+lxcat 6.200000e+01 H2_23_EXCITATION.txt
+
+H3++H2->momentum_transfer
+lxcat 0.000000e+00 H2_25_ELASTIC.txt
+
+
+# H collisions
+H+H2->slowH2+
+lxcat 2.100000e+01 H2_30_IONIZATION.txt
+
+H+H2->fastH+
+lxcat 2.000000e+01 H2_31_IONIZATION.txt
+
+H+H2->Ha(total)
+lxcat 2.300000e+01 H2_33_EXCITATION.txt
+
+H+H2->momentum_transfer
+lxcat 0.000000e+00 H2_36_ELASTIC.txt
+
+
+# H2 collisions
+H2+H2->fastH2+
+lxcat 3.200000e+01 H2_38_IONIZATION.txt
+
+H2+H2->fastH+
+lxcat 2.000000e+01 H2_43_IONIZATION.txt
+
+H2+H2->Ha(total)
+lxcat 1.100000e+01 H2_44_EXCITATION.txt
+
+H2+H2->momentum_transfer
+lxcat 0.000000e+00 H2_46_ELASTIC.txt
+
